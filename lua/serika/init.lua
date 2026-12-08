@@ -64,10 +64,10 @@ function M.setup()
         visual      = palette.selection,
         search      = palette.match,
         statusline  = palette.fg,
-        menu_bg     = palette.bg,
+        menu_bg     = palette.bg_alt,
         menu_sel    = palette.mid_grey,
         fold        = palette.comment,
-        split       = palette.fg,
+        split       = palette.border,
         border      = palette.border,
 
         -- Diagnostics
